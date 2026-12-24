@@ -64,5 +64,11 @@
     "sourceRceptNo": "20261130901150",
     "sourceReportName": "전환주식의전환가액조정              (전환우선주)",
     "updatedAt": "2026-11-30T09:35:47.008Z"
+  },
+  "A008830|6|대동기어6CB": {
+    "currentConversionPrice": "9178",
+    "sourceRceptNo": "20261224900249",
+    "sourceReportName": "전환가액의조정              ",
+    "updatedAt": "2026-12-24T09:58:40.842Z"
   }
 }
